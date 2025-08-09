@@ -1,0 +1,43 @@
+{
+  "name": "ormno",
+  "version": "1.0.5",
+  "description": "ORM simples para Firestore com autenticação anônima automática, pensado para integração com NestJS",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format esm,cjs --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "firestore",
+    "orm",
+    "firebase",
+    "typescript",
+    "crud",
+    "nestjs"
+  ],
+  "author": "Marco Antonio da Silva Mesquita",
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^10.12.5"
+  },
+  "devDependencies": {
+    "tsup": "^7.2.0",
+    "typescript": "^5.5.4"
+  }
+}
